@@ -2,9 +2,7 @@
   <img src="visuals/hero.svg" width="100%" alt="Hi, I'm Nikitha Dayanand. Somewhere between logic and imagination.">
 </p>
 
-<!-- PLACEHOLDER: uncomment once the portfolio site is live
-<p align="center"><a href="https://nikithadayanand04.github.io"><b>Portfolio ↗</b></a></p>
--->
+<p align="center"><a href="https://nikithadayanand04.github.io"><img src="visuals/btn-portfolio.svg" height="56" alt="Visit my portfolio"></a></p>
 
 <p align="center">
   <img src="visuals/about.svg" width="100%" alt="About: I like problems where getting it right matters. B.E. Computer Science and Engineering at RV College of Engineering, Bengaluru. Focus: full-stack, machine learning, databases and algorithms. Builds with Python, React, FastAPI / Flask and SQL.">
