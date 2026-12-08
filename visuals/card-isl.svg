@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 580" width="600" height="580" role="img" aria-label="ISL STEM Bridge: A 3D avatar that teaches science in Indian Sign Language, using real ISLRTC signs. For Deaf students learning STEM.. Learnt: A motion pipeline from tracking to avatar, and building responsibly: no invented signs.. Stack: MediaPipe · Blender · three.js. Experiential Learning · Team 25 Byte Builders"><title>ISL STEM Bridge: A 3D avatar that teaches science in Indian Sign Language, using real ISLRTC signs. For Deaf students learning STEM.. Learnt: A motion pipeline from tracking to avatar, and building responsibly: no invented signs.. Stack: MediaPipe · Blender · three.js. Experiential Learning · Team 25 Byte Builders</title>
+<style>
+  .serif{font-family:'Instrument Serif','Iowan Old Style','Palatino Linotype',Georgia,'Times New Roman',serif;}
+  .sans{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;}
+  .mono{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace;letter-spacing:.14em;text-transform:uppercase;}
+  .fg{fill:#ecebe8;} .muted{fill:#8d8d92;} .lav{fill:#b7aed6;} .dusk{fill:#8c9bb5;}
+  .up{opacity:0;animation:up 1s cubic-bezier(.2,.7,.1,1) forwards;}
+  @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  .draw{stroke-dasharray:6 7;}
+  .shine{animation:shine 6s ease-in-out infinite;}
+  @keyframes shine{0%,100%{opacity:.0}50%{opacity:.55}}
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none!important;opacity:1!important;transform:none!important}
+  }
+</style><defs>
+<linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#ffffff"/><stop offset=".2" stop-color="#9fa2aa"/>
+  <stop offset=".38" stop-color="#f4f3f8"/><stop offset=".56" stop-color="#8c9bb5"/>
+  <stop offset=".72" stop-color="#e7e3f6"/><stop offset=".88" stop-color="#a3a5ad"/>
+  <stop offset="1" stop-color="#ffffff"/>
+  <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="9s" repeatCount="indefinite"/>
+</linearGradient>
+<radialGradient id="disc" cx=".3" cy=".25" r="1.1">
+  <stop offset="0" stop-color="#ffffff"/><stop offset=".28" stop-color="#e4e4ea"/>
+  <stop offset=".55" stop-color="#a9abb3"/><stop offset=".7" stop-color="#eceaf4"/>
+  <stop offset="1" stop-color="#9c9ea6"/>
+</radialGradient>
+<linearGradient id="chromeText" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#d9d8de"/>
+  <stop offset=".6" stop-color="#a7a9b1"/><stop offset="1" stop-color="#efedf6"/>
+</linearGradient>
+<linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#b7aed6" stop-opacity="0"/>
+  <stop offset=".5" stop-color="#b7aed6" stop-opacity=".9"/>
+  <stop offset="1" stop-color="#8c9bb5" stop-opacity="0"/>
+</linearGradient>
+</defs><rect x=".5" y=".5" width="599" height="579" rx="22" fill="#060607" stroke="rgba(236,235,232,.16)"/><text class="mono muted up" x="40" y="58" font-size="13">04</text><text class="mono up" style="animation-delay:.05s" x="560" y="58" font-size="12" text-anchor="end" fill="#8c9bb5">Accessibility · 3D</text><line x1="40" y1="76" x2="560" y2="76" stroke="rgba(236,235,232,.16)"/><text class="serif up" style="animation-delay:.1s" x="38" y="140" font-size="52" fill="url(#chromeText)">ISL STEM Bridge</text><text class="sans fg up" style="animation-delay:0.20s" x="40" y="186" font-size="19.5">A 3D avatar that teaches science in Indian Sign</text><text class="sans fg up" style="animation-delay:0.26s" x="40" y="215" font-size="19.5">Language, using real ISLRTC signs.</text><text class="mono muted up" style="animation-delay:.3s" x="40" y="258" font-size="11.5">Who it’s for</text><text class="sans fg up" style="animation-delay:0.32s" x="40" y="284" font-size="17.5">Deaf students learning STEM.</text><text class="mono muted up" style="animation-delay:.36s" x="40" y="319" font-size="11.5">What I learnt</text><text class="sans muted up" style="animation-delay:0.38s" x="40" y="345" font-size="17.5">A motion pipeline from tracking to avatar, and</text><text class="sans muted up" style="animation-delay:0.44s" x="40" y="370" font-size="17.5">building responsibly: no invented signs.</text><text class="mono up" style="animation-delay:.42s" x="40" y="466" font-size="11.5" fill="#c9c9cd">MediaPipe · Blender · three.js</text><line x1="40" y1="486" x2="560" y2="486" stroke="rgba(236,235,232,.16)"/><text class="sans muted up" style="animation-delay:.46s" x="40" y="538" font-size="15" font-style="italic">Experiential Learning · Team 25 Byte Builders</text><g class="up" style="animation-delay:.3s"><rect x="390" y="506" width="170" height="52" rx="26.0" fill="#0e0e11" stroke="url(#ring)" stroke-width="1.6"/><rect x="416.0" y="556.5" width="118.0" height="1.5" fill="url(#glow)" class="shine"/><text class="sans" x="414" y="537.76" font-size="16" font-weight="500" fill="#ecebe8">View repo</text><circle cx="534.0" cy="532.0" r="20.0" fill="url(#disc)"/><path d="M526.0 540.0 L542.0 524.0 M529.6 524.0 H542.0 V536.4" stroke="#0c0c0e" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
