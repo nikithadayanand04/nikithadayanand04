@@ -4,9 +4,7 @@
   <img alt="Nikitha Dayanand — Somewhere between logic and imagination" src="assets/banner-light.svg" width="100%">
 </picture>
 
-### Hi, I'm Nikitha Dayanand
-
-Computer Science and Engineering student at **RV College of Engineering, Bengaluru**. I build full-stack and machine-learning projects (evidence systems, health screening, accessibility tools), and I care about getting them right.
+**Hi!** I'm a Computer Science and Engineering student at **RV College of Engineering, Bengaluru**. I build full-stack and machine-learning projects (evidence systems, health screening, accessibility tools), and I care about getting them right.
 
 <!-- PLACEHOLDER: uncomment once the portfolio site is live
 <sub><b>Portfolio</b> · <a href="https://nikithadayanand04.github.io">nikithadayanand04.github.io</a></sub>
