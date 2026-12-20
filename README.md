@@ -34,6 +34,10 @@
 </p>
 
 <p align="center">
+  <a href="https://leetcode.com/u/Nikitha_Dayanand/"><img src="https://leetcard.jacoblin.cool/Nikitha_Dayanand?theme=dark&font=Inter&ext=heatmap&border=0&radius=22&colors=%23060607,%23161619,%23ecebe8,%23a9abb0,%23b7aed6,%238c9bb5,%23c9c9cd,%23b7aed6" width="60%" alt="LeetCode stats for Nikitha_Dayanand: problems solved by difficulty and a 52-week activity heatmap. Updates automatically."></a>
+</p>
+
+<p align="center">
   <img src="visuals/college.svg" width="100%" alt="College: RV College of Engineering, Bengaluru, B.E. Computer Science and Engineering, and the projects each course led to.">
 </p>
 
